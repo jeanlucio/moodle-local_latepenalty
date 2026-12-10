@@ -1,5 +1,11 @@
 # Changes
 
+## [v1.5.3] — 2026-12-10
+
+### Privacy
+
+- The privacy registry of the site now says that the late penalty is written into the course gradebook, where Moodle's grades subsystem keeps it
+
 ## [v1.5.2] — 2026-11-16
 
 ### Compatibility
