@@ -1,6 +1,6 @@
 # 🧪 Testes Automatizados
 
-O Late Penalty inclui **470 testes PHPUnit** e **16 cenários Behat**, executados em todo push de
+O Late Penalty inclui **483 testes PHPUnit** e **16 cenários Behat**, executados em todo push de
 CI na matriz completa: Moodle 4.5, 5.0, 5.1, 5.2 e 5.3 (`main`), cada um com PostgreSQL e
 MariaDB. Alguns testes só se aplicam onde o core oferece o recurso que verificam (o prazo final
 do questionário a partir do 5.3, as notas com dedução a partir da correção da penalidade por
@@ -38,7 +38,7 @@ modo que um teste não passa com uma suposição errada sobre onde o módulo gua
 | `report/controller_test`, `report/deadline_column_test`, `report/discount_test` | O relatório: restrição por grupos, filtros, exportação, cada origem de prazo, número de consultas, desconto e pontos descontados nas duas bases |
 | `override/controller_test`, `group_override/controller_test`, `group_scope_test` | Páginas de sobreposição e restrição por grupos separados |
 | `engine_edges_test` | Casos de borda do motor, dos observadores e da tarefa agendada |
-| `privacy/provider_test` | Exportação e exclusão da API de Privacidade |
+| `privacy/provider_test` | Metadados da API de Privacidade (inclusive o vínculo com o subsistema de notas), exportação e exclusão |
 | `backup/restore_test` | Regras e sobreposições no backup e na restauração, com os prazos deslocados junto com a data de início do curso |
 | `upgrade_test` | A atualização a partir da 1.1.x e o passo de instalação |
 

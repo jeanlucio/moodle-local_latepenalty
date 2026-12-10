@@ -1,6 +1,6 @@
 # 🧪 Automated Tests
 
-Late Penalty ships with **470 PHPUnit tests** and **16 Behat scenarios**, run on every CI push
+Late Penalty ships with **483 PHPUnit tests** and **16 Behat scenarios**, run on every CI push
 across the full matrix: Moodle 4.5, 5.0, 5.1, 5.2 and 5.3 (`main`), each on PostgreSQL and
 MariaDB. A few tests only apply where the core offers the feature they check (the quiz due date
 from 5.3, deducted marks from the core late-penalty fix) and are skipped elsewhere.
@@ -37,7 +37,7 @@ on a wrong assumption about where a module keeps its data.
 | `report/controller_test`, `report/deadline_column_test`, `report/discount_test` | The report: group restrictions, filters, export, each deadline origin, query count, discount and points discounted on both bases |
 | `override/controller_test`, `group_override/controller_test`, `group_scope_test` | Override pages and separate-groups restrictions |
 | `engine_edges_test` | Edge cases of the engine, the observers and the scheduled task |
-| `privacy/provider_test` | Privacy API export and deletion |
+| `privacy/provider_test` | Privacy API metadata (including the link to the grades subsystem), export and deletion |
 | `backup/restore_test` | Rules and overrides through backup and restore, deadlines shifted with the course start date |
 | `upgrade_test` | The upgrade from 1.1.x and the installation step |
 

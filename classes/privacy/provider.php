@@ -57,6 +57,9 @@ class provider implements
             ],
             'privacy:metadata:local_latepenalty_overrides'
         );
+        // The penalty itself is written into the gradebook (deducted mark or overridden final grade, plus the grade
+        // history), whose export and deletion the grades subsystem already handles.
+        $collection->add_subsystem_link('core_grades', [], 'privacy:metadata:core_grades');
         return $collection;
     }
 

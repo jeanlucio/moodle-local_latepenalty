@@ -110,6 +110,7 @@ $string['overrides_mode_user'] = 'User overrides';
 $string['overrides_rule_disabled'] = 'The late penalty rule for this activity is currently disabled.';
 $string['percent'] = '{$a}%';
 $string['pluginname'] = 'Late Penalty';
+$string['privacy:metadata:core_grades'] = 'The late penalty is written into the course gradebook, where the grades subsystem keeps the grade, the deducted mark and their history.';
 $string['privacy:metadata:local_latepenalty_overrides'] = 'Per-student deadline and penalty rate overrides configured by teachers for specific activities.';
 $string['privacy:metadata:local_latepenalty_overrides:cmid'] = 'The course module this override applies to.';
 $string['privacy:metadata:local_latepenalty_overrides:daily_penalty'] = 'Custom daily penalty percentage for this student, or null to inherit the activity rule.';

@@ -92,10 +92,13 @@ final class provider_test extends provider_testcase {
         $collection = new \core_privacy\local\metadata\collection('local_latepenalty');
         $collection = provider::get_metadata($collection);
 
-        $tables = $collection->get_collection();
+        $tables = array_values(array_filter(
+            $collection->get_collection(),
+            fn($item) => $item instanceof \core_privacy\local\metadata\types\database_table
+        ));
         self::assertCount(1, $tables);
 
-        $table = reset($tables);
+        $table = $tables[0];
         self::assertSame('local_latepenalty_overrides', $table->get_name());
 
         $fields = $table->get_privacy_fields();
@@ -106,6 +109,20 @@ final class provider_test extends provider_testcase {
         self::assertArrayHasKey('max_penalty', $fields);
         self::assertArrayHasKey('timecreated', $fields);
         self::assertArrayHasKey('timemodified', $fields);
+    }
+
+    /**
+     * get_metadata() points to the grades subsystem, where the penalty itself is written.
+     */
+    public function test_get_metadata_links_the_grades_subsystem(): void {
+        $links = array_values(array_filter(
+            provider::get_metadata(new \core_privacy\local\metadata\collection('local_latepenalty'))->get_collection(),
+            fn($item) => $item instanceof \core_privacy\local\metadata\types\subsystem_link
+        ));
+
+        self::assertCount(1, $links);
+        self::assertSame('core_grades', $links[0]->get_name());
+        self::assertSame('privacy:metadata:core_grades', $links[0]->get_summary());
     }
 
     /**

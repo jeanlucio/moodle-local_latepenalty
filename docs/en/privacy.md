@@ -8,7 +8,7 @@ This plugin stores personal data in one table:
 
 The Privacy Provider (`classes/privacy/provider.php`) implements the full Moodle Privacy API:
 
-* **Metadata declaration** — describes the personal data stored in `local_latepenalty_overrides`.
+* **Metadata declaration** — describes the personal data stored in `local_latepenalty_overrides`, and links the grades subsystem (`core_grades`), where the penalty itself is written.
 * **Context discovery** — `get_contexts_for_userid()` locates all module contexts where a user has an override record.
 * **User discovery** — `get_users_in_context()` identifies all users with override records in a given module context.
 * **Data export** — `export_user_data()` exports each override record (deadline, rates, timestamps) under the activity's module context.
@@ -17,4 +17,4 @@ The Privacy Provider (`classes/privacy/provider.php`) implements the full Moodle
 The following data is **not** managed by this plugin's Privacy API:
 
 * **Penalty rule configuration** (`local_latepenalty_rules`, `local_latepenalty_group_overrides`) — stored per course module or per group, not per individual user.
-* **Grade modifications** — recorded in Moodle's standard `grade_grades_history` table, which is owned and managed by Moodle core.
+* **Grade modifications** — the penalty is written into the gradebook (the deducted mark, or an overridden final grade on cores without it) and recorded in Moodle's standard `grade_grades_history` table. These are owned by Moodle core, and the grades subsystem's own Privacy Provider exports and deletes them; the link above makes this visible in the site's privacy registry.

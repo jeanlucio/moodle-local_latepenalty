@@ -110,6 +110,7 @@ $string['overrides_mode_user'] = 'Sobreposições de usuário';
 $string['overrides_rule_disabled'] = 'A regra de penalidade por atraso desta atividade está atualmente desabilitada.';
 $string['percent'] = '{$a}%';
 $string['pluginname'] = 'Penalidade por Atraso';
+$string['privacy:metadata:core_grades'] = 'A penalidade por atraso é gravada no livro de notas do curso, onde o subsistema de notas guarda a nota, o desconto e o histórico.';
 $string['privacy:metadata:local_latepenalty_overrides'] = 'Sobreposições de prazo e taxa de penalidade por estudante, configuradas pelos professores para atividades específicas.';
 $string['privacy:metadata:local_latepenalty_overrides:cmid'] = 'O módulo do curso ao qual esta sobreposição se aplica.';
 $string['privacy:metadata:local_latepenalty_overrides:daily_penalty'] = 'Percentual de desconto diário personalizado para este estudante, ou nulo para herdar a regra da atividade.';
